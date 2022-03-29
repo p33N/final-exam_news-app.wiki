@@ -1,0 +1,1 @@
+scrum gúide link: https://scrumguides.org/scrum-guide.html
